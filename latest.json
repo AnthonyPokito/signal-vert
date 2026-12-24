@@ -1,6 +1,6 @@
 {
-  "version": "1.3.8",
+  "version": "1.3.9",
   "electron": "33.2.1",
-  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.3.8-maj.zip",
-  "notes": "TCO plein écran et compositions"
+  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.3.9-maj.zip",
+  "notes": "Correctif des compositions"
 }
