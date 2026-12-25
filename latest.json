@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "electron": "33.2.1",
-  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.4.1-maj.zip",
-  "notes": "Accords avec les postes IA"
+  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.4.2-maj.zip",
+  "notes": "Situation en direct et vitesse en avant"
 }
