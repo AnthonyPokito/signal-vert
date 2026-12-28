@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "nom": "1.5.0",
-  "build": 150,
+  "version": "1.5.1",
+  "nom": "1.5.1",
+  "build": 151,
   "electron": "33.2.1",
-  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.5.0-maj.zip",
-  "notes": "Paul, votre adjoint"
+  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.5.1-maj.zip",
+  "notes": "Maintenon, Nogent et le TGV M"
 }
