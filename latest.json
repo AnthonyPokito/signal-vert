@@ -1,8 +1,8 @@
 {
-  "version": "1.4.9",
-  "nom": "1.4.9",
-  "build": 149,
+  "version": "1.5.0",
+  "nom": "1.5.0",
+  "build": 150,
   "electron": "33.2.1",
-  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.4.9-maj.zip",
-  "notes": "Le poste prend vie"
+  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.5.0-maj.zip",
+  "notes": "Paul, votre adjoint"
 }
