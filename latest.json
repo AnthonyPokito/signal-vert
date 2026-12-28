@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "nom": "1.5.2",
-  "build": 152,
+  "version": "1.6.0",
+  "nom": "1.6.0",
+  "build": 160,
   "electron": "33.2.1",
-  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.5.2-maj.zip",
-  "notes": "Les TGV Duplex arrivent"
+  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.6.0-maj.zip",
+  "notes": "Des postes à l’ancienne"
 }
