@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "nom": "1.5.1",
-  "build": 151,
+  "version": "1.5.2",
+  "nom": "1.5.2",
+  "build": 152,
   "electron": "33.2.1",
-  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.5.1-maj.zip",
-  "notes": "Maintenon, Nogent et le TGV M"
+  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.5.2-maj.zip",
+  "notes": "Les TGV Duplex arrivent"
 }
