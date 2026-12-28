@@ -1,6 +1,8 @@
 {
-  "version": "1.4.8",
+  "version": "1.4.9",
+  "nom": "1.4.9",
+  "build": 149,
   "electron": "33.2.1",
-  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.4.8-maj.zip",
-  "notes": "Mur d'écrans dans le poste, une caméra par quai, parking et jardin"
+  "url": "https://raw.githubusercontent.com/AnthonyPokito/signal-vert/main/maj/Signal-Vert-1.4.9-maj.zip",
+  "notes": "Le poste prend vie"
 }
